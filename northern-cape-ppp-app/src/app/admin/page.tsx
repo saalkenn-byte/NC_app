@@ -56,6 +56,12 @@ export default async function AdminPage() {
                   <select name="status" defaultValue={b.status} className="rounded border px-2 py-1 text-xs">
                     <option value="geverifieer">Aktief</option>
                     <option value="onaktief">Onaktief</option>
+                    <select name="status" defaultValue={b.status} className="rounded border px-2 py-1 text-xs">
+                    <option value="geverifieer">Aktief / Geverifieer</option>
+                    <option value="wag_verifikasie">Wag op Verifiëring</option>
+                    <option value="onaktief">Onaktief</option>
+                  </select>
+
                   </select>
                   <button type="submit" className="rounded bg-emerald-700 px-3 py-1 text-xs font-bold text-white">Stoor</button>
                 </form>
