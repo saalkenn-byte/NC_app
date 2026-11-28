@@ -3024,3 +3024,21 @@ a {
     bottom: 11px;
   }
 }
+html {
+  font-size: 18px;
+}
+
+body {
+  line-height: 1.6;
+  color: #0f172a;
+}
+
+.text-xs {
+  font-size: 0.85rem !important;
+  line-height: 1.35rem !important;
+}
+
+.text-sm {
+  font-size: 0.95rem !important;
+  line-height: 1.45rem !important;
+}
