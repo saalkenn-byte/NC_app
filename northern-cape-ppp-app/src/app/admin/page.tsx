@@ -28,7 +28,7 @@ export default async function AdminPage() {
   ]);
 
   return (
-    <div className="min-h-screen bg-slate-100 text-slate-900">
+    <div className="admin-compact min-h-screen bg-slate-100 text-slate-900">
       <header className="bg-slate-900 px-6 py-6 text-white">
         <div className="mx-auto flex max-w-6xl items-center justify-between">
           <h1 className="text-2xl font-extrabold">Noord-Kaap PPP Admin</h1>
