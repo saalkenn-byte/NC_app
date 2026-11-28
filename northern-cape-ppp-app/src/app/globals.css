@@ -3029,25 +3029,16 @@ html {
 }
 
 body {
-  line-height: 1.65;
+  line-height: 1.6;
   color: #0f172a;
 }
 
 .text-xs {
-  font-size: 0.95rem !important;
-  line-height: 1.45rem !important;
-  font-weight: 500 !important;
+  font-size: 0.85rem !important;
+  line-height: 1.35rem !important;
 }
 
 .text-sm {
-  font-size: 1.05rem !important;
-  line-height: 1.55rem !important;
+  font-size: 0.95rem !important;
+  line-height: 1.45rem !important;
 }
-
-input,
-select,
-textarea,
-button {
-  font-size: 1rem !important;
-}
-
