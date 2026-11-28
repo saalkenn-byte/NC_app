@@ -155,6 +155,22 @@ export default async function HomePage() {
           </span>
         </div>
         <div className="flex items-center gap-3">
+                  <div className="flex items-center gap-3">
+          <Link
+            href="/verskaffer"
+            className="rounded bg-emerald-700 px-3 py-1 text-xs font-bold text-white hover:bg-emerald-600"
+          >
+            My Besigheid
+          </Link>
+          {session.role === "admin" && (
+            <Link
+              href="/admin"
+              className="rounded bg-amber-500 px-3 py-1 text-xs font-bold text-slate-950 hover:bg-amber-400"
+            >
+              Admin Paneel
+            </Link>
+          )}
+
           {session.role === "admin" && (
             <Link
               href="/admin"
