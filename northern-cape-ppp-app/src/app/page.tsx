@@ -145,32 +145,22 @@ export default async function HomePage() {
     verified: row.verified,
   }));
 
-  return (
-    <>
-      <div className="flex flex-wrap items-center justify-between gap-2 border-b bg-slate-900 px-4 py-2.5 text-sm text-white">
-        <div>
+    return (
+    <main>
+      <header className="flex flex-wrap items-center justify-between gap-2 border-b bg-slate-900 px-4 py-2.5 text-sm text-white">
+        <p>
           Welkom, <strong>{session.fullName}</strong>{" "}
           <span className="ml-1 rounded bg-emerald-700 px-2 py-0.5 text-xs font-semibold uppercase">
             {session.role}
           </span>
-        </div>
-        <div className="flex items-center gap-3">
-                  <div className="flex items-center gap-3">
+        </p>
+        <nav className="flex items-center gap-3">
           <Link
             href="/verskaffer"
             className="rounded bg-emerald-700 px-3 py-1 text-xs font-bold text-white hover:bg-emerald-600"
           >
             My Besigheid
           </Link>
-          {session.role === "admin" && (
-            <Link
-              href="/admin"
-              className="rounded bg-amber-500 px-3 py-1 text-xs font-bold text-slate-950 hover:bg-amber-400"
-            >
-              Admin Paneel
-            </Link>
-          )}
-
           {session.role === "admin" && (
             <Link
               href="/admin"
@@ -187,14 +177,14 @@ export default async function HomePage() {
               Teken uit
             </button>
           </form>
-        </div>
-      </div>
+        </nav>
+      </header>
 
       <CommunityApp
         projects={projectData}
         businesses={businessData}
         opportunities={opportunityData}
       />
-    </>
+    </main>
   );
 }
