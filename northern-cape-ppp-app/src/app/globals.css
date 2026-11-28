@@ -3042,3 +3042,26 @@ body {
   font-size: 0.95rem !important;
   line-height: 1.45rem !important;
 }
+.admin-compact {
+  font-size: 12px !important;
+  line-height: 1.4 !important;
+}
+
+.admin-compact .text-xs,
+.admin-compact .text-sm,
+.admin-compact p,
+.admin-compact input,
+.admin-compact select,
+.admin-compact button,
+.admin-compact a {
+  font-size: 12px !important;
+  line-height: 1.4 !important;
+}
+
+.admin-compact h1 {
+  font-size: 18px !important;
+}
+
+.admin-compact h2 {
+  font-size: 15px !important;
+}
